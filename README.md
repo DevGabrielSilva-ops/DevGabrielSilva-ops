@@ -3,7 +3,7 @@
 # 👨‍💻 Gabriel Silva Evaristo
 
 💻 Desenvolvedor Full Stack  
-🚀 Estudando JavaScript, React, Node.js e Mysql  
+🚀 Estudando Nest.js, React, Node.js e Mysql  
 📚 Sempre buscando aprender novas tecnologias  
 
 ---
